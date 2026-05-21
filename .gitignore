@@ -1,0 +1,22 @@
+cat > .gitignore << 'EOF'
+# Entorno virtual
+venv/
+env/
+.venv/
+
+# Variables de entorno (contienen datos sensibles)
+.env
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+EOF
