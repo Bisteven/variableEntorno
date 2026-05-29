@@ -126,6 +126,8 @@ pip freeze > requirements.txt
 
 ---
 
+## 8. Link de video: https://youtu.be/GGg8YwEyhfA
+
 ## Dependencias
 
 - `python-dotenv==1.0.1` — Carga variables desde archivos `.env`
